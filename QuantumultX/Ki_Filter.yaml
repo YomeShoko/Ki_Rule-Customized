@@ -10,4 +10,8 @@ payload:
   - DOMAIN-SUFFIX,bytedance.com
   - DOMAIN-SUFFIX,byteimg.com
   - DOMAIN-SUFFIX,fqnovel.com
+  - DOMAIN-SUFFIX,fqnovelpic.com
+  - DOMAIN-SUFFIX,douyin.com
+  - DOMAIN-SUFFIX,qznovelvod.com
+  - DOMAIN-SUFFIX,ecombdapi.com
   - DOMAIN-SUFFIX,zijieapi.com
