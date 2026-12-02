@@ -1,0 +1,13 @@
+payload:
+  # 自己添加的域
+
+  #红果短剧
+  - DOMAIN-SUFFIX,hongguoapp.cn
+  - DOMAIN-SUFFIX,fengbao8.com
+  - DOMAIN-SUFFIX,bfllvip.com
+  - DOMAIN-KEYWORD,hongguo
+  - DOMAIN-SUFFIX,snssdk.com
+  - DOMAIN-SUFFIX,bytedance.com
+  - DOMAIN-SUFFIX,byteimg.com
+  - DOMAIN-SUFFIX,fqnovel.com
+  - DOMAIN-SUFFIX,zijieapi.com
