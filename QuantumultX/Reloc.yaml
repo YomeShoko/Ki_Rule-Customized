@@ -1,0 +1,5 @@
+# Quantumult X: Reloc iReloc
+
+host-suffix, gs-loc.apple.com, reject
+host-suffix, gs-loc-cn.apple.com, reject
+host-keyword, gs-loc, reject
