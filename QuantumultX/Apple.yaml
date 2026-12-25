@@ -1,0 +1,33 @@
+# Apple
+DOMAIN-SUFFIX,aaplimg.com,Apple
+DOMAIN-SUFFIX,apple.co,Apple
+DOMAIN-SUFFIX,apple.com,Apple
+DOMAIN-SUFFIX,apple.com.cn,Apple
+DOMAIN-SUFFIX,apple-cloudkit.com,Apple
+DOMAIN-SUFFIX,apple-livephotoskit.com,Apple
+DOMAIN-SUFFIX,apple-mapkit.com,Apple
+DOMAIN-SUFFIX,applemusic.com,Apple
+DOMAIN-SUFFIX,appstore.com,Apple
+DOMAIN-SUFFIX,apzones.com,Apple
+DOMAIN-SUFFIX,cdn-apple.com,Apple
+DOMAIN-SUFFIX,icloud.com,Apple
+DOMAIN-SUFFIX,icloud.com.cn,Apple
+DOMAIN-SUFFIX,icloud-content.com,Apple
+DOMAIN-SUFFIX,me.com,Apple
+DOMAIN-SUFFIX,mzstatic.com,Apple
+DOMAIN-KEYWORD,apple.com.akadns.net,Apple
+DOMAIN-KEYWORD,apple.com.edgekey.net,Apple
+DOMAIN-KEYWORD,apple-support.akadns.net,Apple
+DOMAIN-KEYWORD,icloud.com.akadns.net,Apple
+
+# Apple AI for GPT
+DOMAIN,apple-relay.apple.com,Apple
+DOMAIN-SUFFIX,apple-relay.cloudflare.com,Apple
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com,Apple
+DOMAIN-SUFFIX,guzzoni.apple.com,Apple
+DOMAIN-SUFFIX,smoot.apple.com,Apple
+DOMAIN,gspe1-ssl.ls.apple.com,Apple
+DOMAIN,setup.icloud.com,Apple
+DOMAIN,gsa.apple.com,Apple
+DOMAIN-SUFFIX,acsegateway.icloud.com,Apple
+DOMAIN,appleid.cdn-apple.com,Apple
